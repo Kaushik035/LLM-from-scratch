@@ -1,1 +1,1 @@
-![stages](image.png)
+![stages to cover](image.png)
